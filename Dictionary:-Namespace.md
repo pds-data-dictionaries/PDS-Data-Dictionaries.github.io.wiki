@@ -1,0 +1,1 @@
+Include a namespace registry
