@@ -1,1 +1,0 @@
-Collection of links for stewards
