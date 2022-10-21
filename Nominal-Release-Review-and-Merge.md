@@ -6,10 +6,13 @@ Pull requests should already be created in your repos with the new IM added to y
 
 **Once you have completed your review** and everything builds successfully, feel free to approve and merge the pull request. Once merged, this new version of the LDD will be automatically included in the new [PDS Data Dictionaries](https://pds.nasa.gov/datastandards/dictionaries/) web page when the IM is released.
 
-_NOTE: Only the new version LDD built with the new version of the PDS4 Information Model will be released with the IM. For example, if this is a build for PDS4 v1.19.0.0 (1J00), on the 1J00 version of the LDD will be released (e.g. PDS4_IMG_1000_1J00). If you would like the LDD released for other IM versions, you will need to [submit a request for the other versions here](https://github.com/NASA-PDS/pdsen-operations/issues/new?assignees=c-suh%2C+elawsgh&labels=ldd-release&template=pds-ldd-release-request.md&title=%5Bldd-release%5D+%3CLDD+Name%3E+LDD+Version%3A%3CLDD_version%3E+IM+Version%3A%3CIM_Version%3E)._
+_NOTE: Only the new version LDD built with the new version of the PDS4 Information Model will be released with the IM. For example, if this is a build for PDS4 v1.19.0.0 (1J00), on the 1J00 version of the LDD will be released (e.g. PDS4_IMG_1000_1J00). If you would like the LDD released for other IM versions, you will need to [submit a request for the other versions here](https://github.com/NASA-PDS/pdsen-operations/issues/new?template=-ldd-request--pds-ldd-release.md)._
 
 
 # Testing Tips
+
+## Automated Testing
+Ideally you would have some regression test files under the `test/` directory in your repo. If not, you can test manually using validate, as noted below.
 
 ## Validate
 Since the PDS4 Information Model is a "candidate" release, updates are deployed into `develop` directories through the beta testing and I&T lifecycle. When attempting to test with validate, there are a few ways you can "point" your labels towards this candidate release of the IM:
